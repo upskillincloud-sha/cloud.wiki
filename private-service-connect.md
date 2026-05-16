@@ -36,6 +36,10 @@ RqHaa>/U@+Q,08GR
 
 <img width="1902" height="752" alt="image" src="https://github.com/user-attachments/assets/57306f56-5936-41e0-8a50-eeddb225119b" />
 
+# save cloud sql
+
+<img width="1217" height="1096" alt="image" src="https://github.com/user-attachments/assets/f22740fe-6fc1-49c1-a236-4a9fa3649d12" />
+
 
 
 
