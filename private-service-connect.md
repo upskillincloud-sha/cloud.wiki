@@ -10,3 +10,8 @@ RqHaa>/U@+Q,08GR
 
 <img width="1872" height="560" alt="image" src="https://github.com/user-attachments/assets/6b479736-2335-418c-ab58-1cda1aafc689" />
 
+# private ip
+
+<img width="812" height="1017" alt="image" src="https://github.com/user-attachments/assets/b0fbd9bc-e2b1-47e3-95fc-bbff21d5db05" />
+
+
