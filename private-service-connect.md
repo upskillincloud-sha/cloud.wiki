@@ -32,5 +32,10 @@ RqHaa>/U@+Q,08GR
 
 <img width="1902" height="807" alt="image" src="https://github.com/user-attachments/assets/caa93e78-2d9b-41dd-a4c0-060a81314bca" />
 
+# cloud sql got peered
+
+<img width="1902" height="752" alt="image" src="https://github.com/user-attachments/assets/57306f56-5936-41e0-8a50-eeddb225119b" />
+
+
 
 
