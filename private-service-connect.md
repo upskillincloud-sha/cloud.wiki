@@ -1,0 +1,7 @@
+Set a password for the root user. Learn more 
+
+RqHaa>/U@+Q,08GR
+
+<img width="1487" height="987" alt="image" src="https://github.com/user-attachments/assets/67e2f1db-56fb-47cc-8d44-9621b30d1265" />
+
+<img width="1326" height="710" alt="image" src="https://github.com/user-attachments/assets/8135f898-ce61-4b97-8743-4e79a07704db" />
