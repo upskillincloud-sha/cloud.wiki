@@ -14,4 +14,9 @@ RqHaa>/U@+Q,08GR
 
 <img width="812" height="1017" alt="image" src="https://github.com/user-attachments/assets/b0fbd9bc-e2b1-47e3-95fc-bbff21d5db05" />
 
+# enable private service connect
+
+<img width="1830" height="592" alt="image" src="https://github.com/user-attachments/assets/4f72e893-1ead-4b88-8b65-dc27030361aa" />
+
+
 
