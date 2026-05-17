@@ -19,6 +19,8 @@
 <img width="1361" height="1074" alt="image" src="https://github.com/user-attachments/assets/ceb68473-54f8-475d-b2df-efe6886d638b" />
 
 
+error
+<img width="1635" height="797" alt="image" src="https://github.com/user-attachments/assets/2ac1a8a2-3d5c-40ef-a527-04394d6fa304" />
 
 
 
